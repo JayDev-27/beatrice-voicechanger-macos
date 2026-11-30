@@ -7,7 +7,8 @@
 **A free, real-time AI voice changer that runs entirely on your Mac.**<br/>
 112 voices, a meme soundboard and a virtual microphone for Discord, Zoom, OBS and games. Download it, drag it in, talk.
 
-[![Download for Mac](https://img.shields.io/badge/Download_for_Mac-v2.2.1-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/JayDev-27/beatrice-voicechanger-macos/releases)
+[![Download for Mac](https://img.shields.io/github/v/release/JayDev-27/beatrice-voicechanger-macos?style=for-the-badge&logo=apple&logoColor=white&label=Download%20for%20Mac&color=000000)](https://github.com/JayDev-27/beatrice-voicechanger-macos/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/JayDev-27/beatrice-voicechanger-macos/total?style=for-the-badge&color=7c8cff&labelColor=000000&label=Downloads)](https://github.com/JayDev-27/beatrice-voicechanger-macos/releases/latest)
 [![Website](https://img.shields.io/badge/Website-project--beatrice.vercel.app-7c8cff?style=for-the-badge&labelColor=000000)](https://project-beatrice.vercel.app)
 [![GitHub Stars](https://img.shields.io/github/stars/JayDev-27/beatrice-voicechanger-macos?style=for-the-badge&color=7c8cff&labelColor=000000)](https://github.com/JayDev-27/beatrice-voicechanger-macos/stargazers)
 
@@ -16,7 +17,7 @@
 ![Runs offline](https://img.shields.io/badge/runs-100%25%20offline-3dffa8?style=flat-square&labelColor=000000)
 ![License](https://img.shields.io/badge/license-MIT-a1a1aa?style=flat-square&labelColor=000000)
 
-[Download](https://github.com/JayDev-27/beatrice-voicechanger-macos/releases) · [Website](https://project-beatrice.vercel.app) · [Windows version](https://github.com/JayDev-27/beatrice-voicechanger-windows) · [Report a bug](https://github.com/JayDev-27/beatrice-voicechanger-macos/issues/new)
+[Download](https://github.com/JayDev-27/beatrice-voicechanger-macos/releases/latest) · [Website](https://project-beatrice.vercel.app) · [Windows version](https://github.com/JayDev-27/beatrice-voicechanger-windows) · [Report a bug](https://github.com/JayDev-27/beatrice-voicechanger-macos/issues/new)
 
 <br/>
 
@@ -68,7 +69,7 @@
 
 ## 🚀 Get started
 
-1. **Download** `Beatrice.Voice.Changer-2.2.1-arm64.dmg` from the [releases page](https://github.com/JayDev-27/beatrice-voicechanger-macos/releases).
+1. **Download** `Beatrice.Voice.Changer-2.2.1-arm64.dmg` from the [latest release](https://github.com/JayDev-27/beatrice-voicechanger-macos/releases/latest).
 2. **Open the DMG and drag** Beatrice into **Applications**.
 3. **Open Beatrice.** The first time, macOS says it can't check the app: click **Done**, open **System Settings → Privacy & Security**, and click **Open Anyway**. You do this once.
 4. **Enter your Mac password** when Beatrice asks to install BlackHole, the virtual microphone. Beatrice selects it as its output for you.
