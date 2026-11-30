@@ -265,7 +265,7 @@ function showBackendError(details) {
     cancelId: 2,
   }).then(({ response }) => {
     if (response === 0) clipboard.writeText(`${message}\n\n${details}`);
-    if (response === 1) shell.openExternal('https://github.com/satiricalguru/Beatrice-voicechanger-mac/issues/new');
+    if (response === 1) shell.openExternal('https://github.com/JayDev-27/beatrice-voicechanger-macos/issues/new');
   });
 }
 
